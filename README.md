@@ -7,19 +7,29 @@
 
 **Computer Engineering student at the University of Aveiro, Portugal.**
 
-Building practical software at the intersection of backend development, AI, automation and network security.
+Building full-stack applications, AI-powered tools and automation with C#/.NET, Python and modern web technologies.
 
 </div>
 
 ## About me
 
 - Studying Computer Engineering at the University of Aveiro, with a background in Computer Networks and Systems.
-- Building Python applications, REST APIs, local AI tools and network monitoring systems.
+- Building full-stack applications with C#/.NET and Python, REST APIs, AI integrations and network monitoring systems.
 - Interested in software engineering, quality assurance, cybersecurity and applied machine learning.
-- Focused on improving software reliability through testing, documentation and reproducible development workflows.
+- Focused on software reliability, automated testing, CI/CD and reproducible Docker deployments.
 - Open to junior IT opportunities and internships.
 
 ## Featured projects
+
+### [Relay — AI-Powered IT Service Desk](https://github.com/Werzaide/Relay-IT-Service-Desk)
+
+[![Relay service overview](https://raw.githubusercontent.com/Werzaide/Relay-IT-Service-Desk/main/docs/screenshots/dashboard.png)](https://github.com/Werzaide/Relay-IT-Service-Desk)
+
+A full-stack ITSM platform featuring AI-assisted troubleshooting, ticket lifecycle management, automated assignment, SLA monitoring, Kanban workflows, reporting and role-based security. Includes automated API and browser tests and containerized deployment.
+
+**Stack:** C# · .NET 10 · ASP.NET Core · Entity Framework Core · React · TypeScript · SQLite · SignalR · OpenRouter · Docker · xUnit · Playwright · GitHub Actions
+
+[Explore Relay →](https://github.com/Werzaide/Relay-IT-Service-Desk)
 
 <table>
 <tr>
@@ -60,6 +70,8 @@ A machine learning application for classifying cattle behavior from acceleromete
 
 **Languages & web**
 
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-475569?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -68,6 +80,12 @@ A machine learning application for classifying cattle behavior from acceleromete
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css&logoColor=white)
 
 **Frameworks, databases & AI**
+
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
+![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square)
+![EF Core](https://img.shields.io/badge/Entity_Framework_Core-512BD4?style=flat-square)
+![SignalR](https://img.shields.io/badge/SignalR-512BD4?style=flat-square)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-334155?style=flat-square)
 
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
@@ -81,6 +99,9 @@ A machine learning application for classifying cattle behavior from acceleromete
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 
 **Development, testing & infrastructure**
+
+![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
@@ -113,7 +134,9 @@ Networking fundamentals: TCP/IP · DNS · DHCP · VPN · Packet Analysis · Intr
 
 **Higher Professional Technical Course (CTeSP)** — Computer Networks and Systems, completed
 
-Currently developing my skills in backend engineering, API testing, CI/CD and secure software development.
+**Certificates of completion — Udemy:** Python (2023) · C#
+
+Currently developing my skills in full-stack engineering, automated testing, CI/CD and secure software development.
 
 ---
 
