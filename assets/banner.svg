@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-labelledby="title desc">
+<title id="title">Danilo Bastos</title><desc id="desc">Computer Engineering student, software development, AI and cybersecurity.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0c1426"/><stop offset="1" stop-color="#172f49"/></linearGradient><pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#9abce0" stroke-opacity=".08"/></pattern></defs>
+<rect width="960" height="220" rx="16" fill="url(#bg)"/><rect width="960" height="220" rx="16" fill="url(#grid)"/>
+<path d="M0 16Q0 0 16 0H944Q960 0 960 16" stroke="#64e1cb" stroke-width="3" fill="none"/>
+<g fill="none" stroke="#64e1cb" stroke-width="1.5" opacity=".55"><path d="M698 47h78l38 38h100M736 165h54l48-48h76M814 85v32M776 47v-23M838 117v77"/><circle cx="698" cy="47" r="4"/><circle cx="736" cy="165" r="4"/><circle cx="914" cy="85" r="4"/><circle cx="914" cy="117" r="4"/><circle cx="776" cy="24" r="3"/><circle cx="838" cy="194" r="3"/></g>
+<g font-family="Arial,Helvetica,sans-serif"><text x="48" y="46" fill="#64e1cb" font-size="13" font-weight="bold" letter-spacing="3">WERZAIDE / DEVELOPER PORTFOLIO</text><text x="46" y="106" font-size="54" font-weight="bold" fill="#f1f5f9">Danilo Bastos</text><text x="49" y="143" font-size="22" fill="#c0d0e4">Computer Engineering Student</text><text x="49" y="183" font-size="16" fill="#a9bbcf">Software Development  ·  Applied AI  ·  Cybersecurity</text></g>
+</svg>
